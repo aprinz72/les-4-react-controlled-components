@@ -1,1 +1,55 @@
 /*Schrijf hier jouw css voor jouw formulier*/
+
+main {
+    background-color: rgba(120, 134, 107, 0.5);
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 10px;
+   }
+
+header {
+    background-image: url('/src/assets/chicken-fajita-wrap.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    width: auto;
+    padding: 0 30px 30px 30px;
+    display: flow-root;
+}
+header h1 {
+    color: rgba(75, 91, 65, 1);
+    font-size: 50px;
+    margin-top: 20px;
+    }
+.gegevens {
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgba(120, 134, 107, 1);
+    margin: 10px 0 10px 0;
+    padding-left: 20px;
+
+}
+.review {
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgba(120, 134, 107, 1);
+    margin: 10px 0 10px 0;
+    padding-left: 20px;
+    }
+
+.age {
+    width: 155px;
+}
+#form-comment{
+    width: 500px;
+    height: 150px;
+    vertical-align: top;
+}
+
+.review h2 {
+    margin-top: 0;
+}
+
+.review label {
+    vertical-align: top;
+}

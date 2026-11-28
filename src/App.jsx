@@ -6,6 +6,7 @@ function App() {
     const [inputAgeValue, setInputAgeValue] = React.useState('');
     const [inputComment,setInputComment] = React.useState('');
     const [newsletterValue, toggleNewsletterValue] = React.useState(false);
+    const [submitMessage, setSubmitMessage] = React.useState("Verstuurd");
 
     function handleSubmit(event) {
         event.preventDefault();
@@ -15,16 +16,21 @@ function App() {
             comment: inputComment,
             newsletter: newsletterValue,
         }, ": is verstuurd")
+        setSubmitMessage("Hoera, gelukt!");
     }
 
     return (
-        <div>
+        <main>
+            <header>
+                <h1>Chicken fajita wrap</h1>
+            </header>
             <form onSubmit={handleSubmit}>
-                <div>
+                <div className="gegevens">
                     <h2>Gegevens</h2>
                     <p>
                         <label htmlFor="form-name">Naam: </label>
                         <input
+                            className= "naam"
                             type="text"
                             id="form-name"
                             name="inputName"
@@ -36,6 +42,7 @@ function App() {
                     <p>
                         <label htmlFor="form-age">Leeftijd: </label>
                         <input
+                            className="age"
                             type="number"
                             id="form-age"
                             name="inputAge"
@@ -45,7 +52,7 @@ function App() {
                         />
                     </p>
                 </div>
-                <div>
+                <div className="review">
                     <h2>Jouw review</h2>
                     <p>
                         <label htmlFor="form-comment">Opmerking: </label>
@@ -72,11 +79,11 @@ function App() {
                     <p>
                         <button
                             type="submit"
-                        >Versturen</button>
+                        >{submitMessage}</button>
                     </p>
                 </div>
             </form>
-        </div>
+        </main>
     );
 }
 
